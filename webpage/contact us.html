@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Contact Us | Paper & Pages</title>
+
+    <link rel="stylesheet" href="bstyle.css">
+
+</head>
+
+<body>
+
+
+<!-- ================= NAVIGATION ================= -->
+
+<header class="top-header">
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            📖
+        </div>
+
+        <div>
+
+            <h2>Paper & Pages</h2>
+
+            <span>BOOKSTORE</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="bindex.html">
+            Home
+        </a>
+
+        <a href="product web.html">
+            Products
+        </a>
+
+        <a href="gallery.html">
+            Gallery
+        </a>
+
+        <a href="contact us.html" class="active">
+            Contact
+        </a>
+
+        <a href="my about.html">
+            About Us
+        </a>
+
+    </nav>
+
+
+    <!-- ICONS -->
+
+    <div class="nav-icons">
+
+         <span class="search-icon" onclick="openSearch()">⌕</span>
+    </div>
+
+</header>
+
+
+
+<!-- ================= CONTACT PAGE ================= -->
+
+<main class="contact-page">
+
+
+    <!-- TITLE -->
+
+    <section class="contact-hero">
+
+        <p class="small-title">
+            WE'D LOVE TO HEAR FROM YOU
+        </p>
+
+        <h1>
+            Contact <span>Us</span>
+        </h1>
+
+        <p>
+            Have a question about our books or your order?
+            Send us a message and we'll be happy to help.
+        </p>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT CONTENT ================= -->
+
+    <section class="contact-container">
+
+
+        <!-- ================= FORM ================= -->
+
+        <div class="contact-form">
+
+            <h2>
+                Customer Inquiry Form
+            </h2>
+
+
+            <form id="contactForm">
+
+
+                <!-- NAME -->
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Full Name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-row">
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email Address"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="form-row">
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Contact Number"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- BOOK CATEGORY -->
+
+                <div class="form-group">
+
+                    <label>
+                        Book Category
+                    </label>
+
+                    <select id="category" required>
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="Fantasy">
+                            Fantasy
+                        </option>
+
+                        <option value="Romance">
+                            Romance
+                        </option>
+
+                        <option value="Mystery">
+                            Mystery
+                        </option>
+
+                        <option value="Thriller">
+                            Thriller
+                        </option>
+
+                        <option value="Young Adult">
+                            Young Adult
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- CONTACT METHOD -->
+
+                <div class="form-group">
+
+                    <label>
+                        Preferred Contact Method
+                    </label>
+
+                    <div class="radio-options">
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="contactMethod"
+                                value="Email"
+                                required
+                            >
+
+                            Email
+                        </label>
+
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="contactMethod"
+                                value="Phone"
+                            >
+
+                            Phone
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICES -->
+
+                <div class="form-group">
+
+                    <label>
+                        Services Interested In
+                    </label>
+
+                    <div class="checkbox-options">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                name="services"
+                                value="Book Purchase"
+                            >
+
+                            Book Purchase
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                name="services"
+                                value="Membership"
+                            >
+
+                            Membership
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                name="services"
+                                value="Delivery Service"
+                            >
+
+                            Delivery Service
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                name="services"
+                                value="Events & Workshops"
+                            >
+
+                            Events & Workshops
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group">
+
+                    <label>
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        placeholder="Type your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+
+                <!-- BUTTONS -->
+
+                <div class="contact-buttons">
+
+                    <button
+                        type="submit"
+                        class="submit-contact"
+                    >
+                        Submit
+                    </button>
+
+
+                    <button
+                        type="reset"
+                        class="reset-contact"
+                    >
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+
+        <!-- ================= CONTACT INFO ================= -->
+
+        <div class="contact-info">
+
+            <h2>
+                Contact Information
+            </h2>
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    📍
+                </div>
+
+                <div>
+
+                    <h3>
+                        Address
+                    </h3>
+
+                    <p>
+                        Philippines
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    ☎
+                </div>
+
+                <div>
+
+                    <h3>
+                        Contact Number
+                    </h3>
+
+                    <p>
+                        +63 993 398 6162
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    ✉
+                </div>
+
+                <div>
+
+                    <h3>
+                        Email
+                    </h3>
+
+                    <p>
+                        paperandpages@gmail.com
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    🌐
+                </div>
+
+                <div>
+
+                    <h3>
+                        Social Media
+                    </h3>
+
+                    <p>
+                       Fb:@PaperAndPagesPH
+                    </p>
+
+                    <p>
+                       Insta:@paperandpages.ph
+                    </p>
+
+                    <p>
+                        Tiktok:@paperandpages.ph
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-message">
+
+                📚 Have a question about a book?
+
+                <br><br>
+
+                Send us a message and
+                we'll be happy to help!
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+
+        <div class="footer-section">
+
+            <h2>
+                📖 Paper & Pages
+            </h2>
+
+            <p>
+                Your cozy corner for stories,
+                knowledge, and new adventures.
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-section">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="bindex.html">
+                Home
+            </a>
+
+            <a href="product web.html">
+                Products
+            </a>
+
+            <a href="gallery.html">
+                Gallery
+            </a>
+
+            <a href="contact us.html">
+                Contact
+            </a>
+
+        </div>
+
+
+
+        <div class="footer-section">
+
+            <h3>
+                Contact Us
+            </h3>
+
+            <p>
+                📍 Philippines
+            </p>
+
+            <p>
+                📧 paperandpages@gmail.com
+            </p>
+
+            <p>
+                📞 +63 993 398 6162
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-section">
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <div class="social-icons">
+
+                <a href="@PaperAndPagesPH">
+                    Facebook
+                </a>
+
+                <a href="@paperandpages.ph">
+                    Instagram
+                </a>
+
+                <a href="@paperandpages.ph">
+                    TikTok
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Paper & Pages Bookstore.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- CURSOR -->
+
+<div class="cursor-glow"></div>
+
+<div class="cursor-dot"></div>
+
+ <div class="search-box" id="searchBox">
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search for a book..."
+        onkeyup="searchBooks()"
+    >
+    <button onclick="closeSearch()">✕</button>
+</div>
+
+
+<!-- YOUR MAIN JAVASCRIPT -->
+
+<script src="product style.js"></script>
+
+
+
+<!-- CONTACT FORM JAVASCRIPT -->
+
+<script>
+
+document
+    .getElementById("contactForm")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert(
+            "💜 Thank you for contacting Paper & Pages! 📚"
+        );
+
+        this.reset();
+
+    });
+
+</script>
+
+
+</body>
+
+</html>

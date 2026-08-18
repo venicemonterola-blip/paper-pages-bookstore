@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Paper & Pages - Products</title>
+
+    <link rel="stylesheet" href="bstyle.css">
+
+</head>
+
+<body>
+
+
+    <header class="top-header">
+
+    <!-- Logo -->
+    <div class="logo">
+        <div class="logo-icon">📖</div>
+        <div>
+            <h2>Paper & Pages</h2>
+            <span>BOOKSTORE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="bindex.html">Home</a>
+        <a href="product web.html" class="active">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact us.html">Contact</a>
+        <a href="my about.html">About Us</a>
+    </nav>
+<div class="nav-icons">
+
+    <button
+        class="nav-icon"
+        onclick="openCart()"
+    >
+        🛒
+        <span id="cartCount">0</span>
+    </button>
+
+    <button
+        class="nav-icon"
+        onclick="openFavorites()"
+    >
+        ♥
+        <span id="favoriteCount">0</span>
+    </button>
+
+</div>
+    
+</header>
+
+    <h1>Our Books</h1>
+
+
+    <!-- Products -->
+
+    <div class="products">
+
+        <div class="product">
+            <img src="images/book1.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Stephanie Garber Books 1</h2>
+
+            <p>₱650</p>
+
+            <button onclick="buyBook('The Midnight Library')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+ 
+            <img src="images/book2.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Suzzanne Collins Books</h2>
+
+            <p>₱595</p>
+
+            <button onclick="buyBook('It Ends With Us')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+
+            <img src="images/book3.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Laura Nowlin Books</h2>
+
+            <p>₱680</p>
+
+            <button onclick="buyBook('Atomic Habits')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+
+            <img src="images/book4.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Jenny Han Books</h2>
+
+            <p>₱450</p>
+
+            <button onclick="buyBook('The Alchemist')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+
+            <img src="images/book5.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Rebecca Yarros Books</h2>
+
+            <p>₱570</p>
+
+            <button onclick="buyBook('The 5 AM Club')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            <img src="images/book6.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Eden Emory Books</h2>
+
+            <p>₱550</p>
+
+            <button onclick="buyBook('The Fault in Our Stars')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+        
+            <img src="images/book7.jpg.jpg">
+            <button class="heart-btn">♡</button>
+
+            <h2>Jennifer Lynn Barnes Books</h2>
+
+            <p>₱620</p>
+
+            <button onclick="buyBook('The Book Thief')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book8.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Taylor Jenkins Reid Book</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Divergent')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book9.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Sarah J. Maas Books</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Sarah J. Maas Books')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book10.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Stephanie Garber Books 2</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Stephanie Garber Books 2')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book11.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Tahereh Mafi Books</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Tahereh Mafi Books')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book12.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Lynn Painter Books 1</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Lynn Painter Books 1')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book13.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Boys Of Tommer Books</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Boys Of Tommer Books')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book14.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Holly Black Books</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Holly Black Books')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book15.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Colleen Hoover Books</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Colleen Hoover Books')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+        <div class="product">
+            
+            <img src="images/book16.jpg.jpg">
+
+            <button class="heart-btn">♡</button>
+
+            <h2>Lynn Painter Books 2</h2>
+
+            <p>₱560</p>
+
+            <button onclick="buyBook('Lynn Painter Books 2')">
+                ADD TO CART
+            </button>
+
+        </div>
+
+
+    </div>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <!-- Brand -->
+        <div class="footer-section">
+            <h2>📖 Paper & Pages</h2>
+            <p>Your cozy corner for stories,<br>
+            knowledge, and new adventures.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="bindex.html">Home</a>
+            <a href="product web.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>📍 Philippines</p>
+            <p>📧 paperandpages@gmail.com</p>
+            <p>📞 +63 993 398 6162</p>
+        </div>
+
+        <!-- Socials -->
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+                <a href="facebook.com">Facebook</a>
+                <a href="instagram.gom">Instagram</a>
+                <a href="tiktok.com">TikTok</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Paper & Pages Bookstore. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<div class="mouse-glow"></div>
+    <!-- YOUR OTHER HTML CONTENT -->
+    <!-- Products, Gallery, About, etc. -->
+
+
+    <!-- CART -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+
+            <button onclick="closeCart()">
+                ×
+            </button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cartTotal">₱0.00</strong>
+        </div>
+
+        <button
+            class="checkout-button"
+            onclick="checkoutOrder()"
+        >
+            Checkout
+        </button>
+
+    </aside>
+
+
+    <!-- FAVORITES -->
+    <aside
+        class="favorite-panel"
+        id="favoritePanel"
+    >
+
+        <div class="favorite-header">
+            <h2>💜 Favorites</h2>
+
+            <button onclick="closeFavorites()">
+                ×
+            </button>
+        </div>
+
+        <div id="favoriteItems"></div>
+
+    </aside>
+
+
+    <!-- THANK YOU POPUP -->
+    <div
+        id="orderSuccess"
+        class="order-popup"
+    >
+
+        <div class="order-popup-box">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h2>
+                Thank You for Your Order! 💜
+            </h2>
+
+            <p>
+                Your order has been placed successfully.
+            </p>
+
+            <p>
+                We hope you enjoy your new books! 📚✨
+            </p>
+
+            <button onclick="closeOrderPopup()">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- CURSOR EFFECT -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+    <script src="product style.js"></script>
+
+</body>
+
+</html>

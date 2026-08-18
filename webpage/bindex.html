@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Paper & Pages Bookstore</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="bstyle.css">
+
+    <!-- Internal CSS -->
+    <style>
+
+        p {
+            font-size: 18px;
+            text-align: center;
+            color: #444;
+        }
+
+        h2 {
+            color: #5b2a86;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header class="top-header">
+
+    <!-- Logo -->
+    <div class="logo">
+        <div class="logo-icon">📖</div>
+        <div>
+            <h2>Paper & Pages</h2>
+            <span>BOOKSTORE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="bindex.html" class="active">Home</a>
+        <a href="product web.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact us.html">Contact</a>
+        <a href="my about.html">About Us</a>
+    </nav>
+
+    <!-- Icons -->
+    <div class="nav-icons">
+        <span class="search-icon" onclick="openSearch()">⌕</span>
+        <button
+        class="nav-icon"
+        onclick="openCart()"
+    >
+        🛒
+        <span id="cartCount">0</span>
+    </button>
+
+    <button
+        class="nav-icon"
+        onclick="openFavorites()"
+    >
+        ♥
+        <span id="favoriteCount">0</span>
+    </button>
+    </div>
+
+</header>
+
+
+    <!-- Title -->
+
+    <h1>Paper & Pages Bookstore</h1>
+<section class="banner-section">
+
+    <!-- Cute decorations -->
+        <span class="cute-star star-one">✦</span>
+        <span class="cute-star star-two">✦</span>
+        <span class="cute-heart heart-one">♡</span>
+        <span class="cute-heart heart-two">♡</span>
+
+
+    <div class="slide active">
+        <img src="images/banner1.png.png" alt="Banner 1">
+    </div>
+
+    <div class="slide">
+        <img src="images/banner2.png.png" alt="Banner 2">
+    </div>
+
+    <div class="slide">
+        <img src="images/banner4.png.png" alt="Banner 3">
+    </div>
+
+    <button class="prev" onclick="plusSlides(-1)">❮</button>
+    <button class="next" onclick="plusSlides(1)">❯</button>
+
+    
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+</section>
+
+
+    <!-- Welcome -->
+
+    <div class="welcome">
+
+        <h2>Welcome to Paper & Pages!</h2>
+
+        <p>
+            Discover stories, adventures, and knowledge
+            all in one place.
+        </p>
+
+        <p>
+            Browse our collection of books and find
+            your next favorite story.
+        </p>
+
+    </div>
+
+    <!-- Featured Books -->
+
+<div class="featured">
+
+    <h2>Featured Books</h2>
+
+    <div class="featured-books">
+
+        <div class="featured-book">
+
+            <img src="images/book1.jpg.jpg">
+
+            <h3>Stephanie Garber Books</h3>
+
+            <p>₱650</p>
+
+            <button onclick="buyBook('The Midnight Library')">
+                View Book
+            </button>
+
+        </div>
+
+
+        <div class="featured-book">
+
+            <img src="images/book2.jpg.jpg">
+
+            <h3>Suzanne Collins Books</h3>
+
+            <p>₱595</p>
+
+            <button onclick="buyBook('It Ends With Us')">
+                View Book
+            </button>
+
+        </div>
+
+
+        <div class="featured-book">
+
+            <img src="images/book3.jpg.jpg">
+
+            <h3>Laura Nowlin Books</h3>
+
+            <p>₱680</p>
+
+            <button onclick="buyBook('Atomic Habits')">
+                View Book
+            </button>
+
+        </div>
+
+
+        <div class="featured-book">
+
+            <img src="images/book4.jpg.jpg">
+
+            <h3>Jenny Han Boooks</h3>
+
+            <p>₱450</p>
+
+            <button onclick="buyBook('The Alchemist')">
+                View Book
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <!-- Brand -->
+        <div class="footer-section">
+            <h2>📖 Paper & Pages</h2>
+            <p>Your cozy corner for stories,<br>
+            knowledge, and new adventures.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="bindex.html">Home</a>
+            <a href="product web.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>📍 Philippines</p>
+            <p>📧 paperandpages@gmail.com</p>
+            <p>📞 +63 993 398 6162</p>
+        </div>
+
+        <!-- Socials -->
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+                <a href="facebook.com">Facebook</a>
+                <a href="instagram.gom">Instagram</a>
+                <a href="tiktok.com">TikTok</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Paper & Pages Bookstore. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<div class="mouse-glow"></div>
+<!-- CURSOR EFFECT -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+   <button class="search-icon" onclick="openSearch()">⌕</button>
+
+<div id="searchBox">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search books..."
+    >
+
+    <button onclick="closeSearch()">✕</button>
+
+    <div id="searchResults"></div>
+
+</div>
+ <!-- CART -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+
+            <button onclick="closeCart()">
+                ×
+            </button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cartTotal">₱0.00</strong>
+        </div>
+
+        <button
+            class="checkout-button"
+            onclick="checkoutOrder()"
+        >
+            Checkout
+        </button>
+
+    </aside>
+
+
+    <!-- FAVORITES -->
+    <aside
+        class="favorite-panel"
+        id="favoritePanel"
+    >
+
+        <div class="favorite-header">
+            <h2>💜 Favorites</h2>
+
+            <button onclick="closeFavorites()">
+                ×
+            </button>
+        </div>
+
+        <div id="favoriteItems"></div>
+
+    </aside>
+
+
+    <!-- JavaScript -->
+
+    <script src="product style.js"></script>
+
+</body>
+
+</html>
